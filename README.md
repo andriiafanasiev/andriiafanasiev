@@ -35,6 +35,7 @@ Frontend developer. I build React apps and Telegram bots, and write about AI and
 
 ## 🚀 Projects
 
+- **[slopscan](https://github.com/andriiafanasiev/slopscan)**: finds and fixes the slop AI agents leave in React, Next.js and Tailwind code, plus an agent skill for Claude Code, Cursor and Codex
 - **[polls-bot](https://github.com/andriiafanasiev/polls-bot)**: daily frontend / AI quiz for my channel, runs on Cloudflare Workers
 - **[Andrii Dev](https://t.me/andridev)**: Telegram channel with AI and tech news (in Ukrainian)
 
