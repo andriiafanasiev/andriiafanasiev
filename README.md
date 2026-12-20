@@ -2,6 +2,14 @@
 
 Frontend developer. I build React apps and Telegram bots, and write about AI and tech in my channel.
 
+## 🚀 Projects
+
+- **[Portfolio](https://github.com/andriiafanasiev/portfolio)**: personal site for websites and Telegram bots for small businesses.
+- **[Zillia](https://github.com/andriiafanasiev/zillia-skincare)**: demo skincare shop with an order CRM.
+- **[Rama Windows](https://github.com/andriiafanasiev/rama-windows)**: windows and doors landing page with a price calculator.
+- **[Kamiana Loza](https://github.com/andriiafanasiev/kamiana-loza-winery)**: winery landing page.
+- **[Tsvit Therapy](https://github.com/andriiafanasiev/tsvit-therapy)**: psychotherapy center landing page.
+  
 ## 💻 Tech stack
 
 **Languages**<br>
@@ -32,12 +40,6 @@ Frontend developer. I build React apps and Telegram bots, and write about AI and
 **Deploy**<br>
 ![Vercel](https://img.shields.io/badge/Vercel-FFFFFF?style=for-the-badge&logo=vercel&logoColor=black)
 ![Cloudflare Workers](https://img.shields.io/badge/Cloudflare_Workers-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
-
-## 🚀 Projects
-
-- **[slopscan](https://github.com/andriiafanasiev/slopscan)**: finds and fixes the slop AI agents leave in React, Next.js and Tailwind code, plus an agent skill for Claude Code, Cursor and Codex
-- **[polls-bot](https://github.com/andriiafanasiev/polls-bot)**: daily frontend / AI quiz for my channel, runs on Cloudflare Workers
-- **[Andrii Dev](https://t.me/andridev)**: Telegram channel with AI and tech news (in Ukrainian)
 
 ## 📫 Contact
 
